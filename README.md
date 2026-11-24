@@ -10,5 +10,3 @@ Hi there! 👋 I'm a 25-year-old programmer with a passion for building innovati
 
 - 🎮 Playing video games
 - 🎧 Listening to music
-- 🎥 Watching movies and series
-- 🎨 Designing stuff
